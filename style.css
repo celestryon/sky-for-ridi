@@ -1,0 +1,47 @@
+:root{--navy:#070d22;--deep:#030614;--gold:#d8b46a;--ivory:#f1e9d6;--mist:#9ca7c6;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{background:radial-gradient(ellipse at 50% 40%,#142250,var(--navy) 55%,var(--deep));color:var(--ivory);font:300 1rem/1.5 Jost,system-ui,sans-serif}
+h1,h2,h3,blockquote{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.15}
+button{font:inherit;color:var(--gold);background:none;border:1px solid #d8b46a77;border-radius:99px;padding:.45rem 1rem;cursor:pointer;transition:.3s}
+button:hover{background:var(--gold);color:var(--navy)}
+:focus-visible{outline:2px solid var(--ivory);outline-offset:3px}
+.screen{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:2rem;padding:2rem;text-align:center;overflow:auto;background:radial-gradient(circle at 50% 45%,#17275a,var(--deep) 75%);transition:opacity 1.2s,visibility 1.2s}
+.screen.gone{opacity:0;visibility:hidden}
+h1{font-size:clamp(2.4rem,8vw,5.5rem);color:var(--gold);letter-spacing:.06em;max-width:12ch}
+.lead,blockquote{font-size:clamp(1.2rem,3vw,1.9rem);max-width:30ch;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic}
+.primary{padding:.8rem 2.8rem;letter-spacing:.2em}
+#closing h2{color:var(--gold);font-size:clamp(2rem,6vw,3.5rem)}
+#main{position:fixed;inset:0;overflow:hidden}
+#stage{position:absolute;inset:0;background:#030614}
+canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+header,footer,#info{position:absolute;z-index:1;text-shadow:0 1px 6px #000}
+header{top:max(.6rem,env(safe-area-inset-top));left:0;right:0;text-align:center;pointer-events:none}
+header h2{font-size:clamp(1.7rem,4vw,2.6rem);color:var(--gold)}
+header p{font-size:.85rem;color:var(--ivory);padding:0 1rem}
+footer{bottom:calc(2.2rem + env(safe-area-inset-bottom));left:50%;translate:-50%;width:min(94%,38rem);text-align:center;padding:.4rem 1rem;background:#070d22b8;border:1px solid #d8b46a44;border-radius:1.6rem}
+input[type=range]{width:100%;accent-color:var(--gold);height:1.8rem}
+#ends{display:flex;justify-content:space-between;align-items:center}
+#ends button,#now{font-size:.85rem}
+#any{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;align-items:center;margin-top:.4rem}
+#any input{font:inherit;font-size:.85rem;color:var(--ivory);background:var(--navy);border:1px solid #d8b46a77;border-radius:.6rem;padding:.2rem .4rem}
+#now[aria-pressed=true]{background:var(--gold);color:var(--navy)}
+output{font:600 1.6rem "Cormorant Garamond",Georgia,serif}
+#loc{position:absolute;z-index:1;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.5rem;padding:.3rem .6rem calc(.3rem + env(safe-area-inset-bottom));background:#030614e6;border-top:1px solid #d8b46a44;font-size:.75rem;color:var(--ivory)}
+footer{bottom:calc(2.3rem + env(safe-area-inset-bottom))}
+@media(max-width:800px){footer{bottom:calc(3.4rem + env(safe-area-inset-bottom))}}
+.link{border:0;padding:.2rem;font-size:.8rem;text-decoration:underline}
+#info{right:1rem;top:11rem;width:15.5rem;max-height:calc(100% - 24rem);overflow:auto;padding:.6rem .9rem;background:#070d22cc;border:1px solid #d8b46a55;border-radius:.8rem;font-size:.82rem}
+summary{cursor:pointer;color:var(--gold);font:600 1.15rem "Cormorant Garamond",Georgia,serif}
+#info>*+*{margin-top:.5rem}
+#special{padding:.2rem 1rem}
+#special h3{color:var(--gold);font-size:clamp(1.3rem,3vw,1.9rem)}
+#moon,li,label,.hint{color:var(--mist)}
+.hint{font-size:.72rem}
+ul{list-style:none;padding:0}
+li button{display:flex;justify-content:space-between;width:100%;border:0;border-bottom:1px solid #ffffff14;border-radius:0;padding:.12rem 0;color:var(--mist)}
+li b{font-weight:400;color:var(--ivory)}
+li button:hover b{color:var(--navy)}
+@media(max-width:800px){#info{right:.6rem;left:auto;max-width:80%;max-height:calc(100% - 29rem)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

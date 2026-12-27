@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Sky on Your Day</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="intro" class="screen">
+  <h1>THE SKY ON YOUR DAY</h1>
+  <p class="lead">The sky above the world, from the day Ridi was born.</p>
+  <button id="enter" class="primary">ENTER</button>
+</section>
+
+<main id="main" inert>
+  <header>
+    <h2 id="date"></h2>
+    <p id="when"></p>
+    <article id="special" hidden><h3></h3><p></p></article>
+  </header>
+  <div id="stage"><canvas id="sky" role="img" tabindex="0"></canvas></div>
+  <details id="info">
+    <summary>In this sky</summary>
+    <p id="moon"></p>
+    <ul id="planets"></ul>
+    <label><input type="checkbox" id="figures" checked> Show constellations</label>
+    <p class="hint">Drag to look around, scroll or pinch to zoom, tap a planet to find it.</p>
+  </details>
+  <footer>
+    <input type="range" id="year" step="1" aria-label="Year">
+    <div id="ends"><button id="first"></button><output id="shown"></output><button id="last"></button></div>
+    <div id="any"><label>Any past time <input type="datetime-local" id="moment" min="2007-12-27T00:00"></label><button id="now" aria-pressed="false">Sky right now</button></div>
+    <button id="finish" class="link">Read the closing message</button>
+  </footer>
+  <p id="loc"><span id="where"></span><span id="coords"></span><span id="fov"></span></p>
+</main>
+
+<section id="closing" class="screen" hidden>
+  <blockquote>From the night Ridi was born to this very day, the universe has kept giving us another sky to look at.</blockquote>
+  <h2 id="wish"></h2>
+  <button id="back" class="primary">Return to the sky</button>
+</section>
+
+<script src="vendor/astronomy.browser.min.js"></script>
+<script src="data.js"></script>
+<script src="config.js"></script>
+<script src="sky.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
